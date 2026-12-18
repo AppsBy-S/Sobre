@@ -1,0 +1,34 @@
+appId: com.appsbys.sobre
+productName: Sobre
+copyright: AppsBy-S
+directories:
+  output: instaladores
+files:
+  - out/**
+  - package.json
+  - '!**/node_modules/zod/src/**'
+electronLanguages: [es, es-419, en-US]
+publish: null
+# Cierra las puertas que Electron deja abiertas para depurar.
+electronFuses:
+  runAsNode: false
+  enableNodeOptionsEnvironmentVariable: false
+  enableNodeCliInspectArguments: false
+  enableEmbeddedAsarIntegrityValidation: true
+  onlyLoadAppFromAsar: true
+win:
+  target: nsis
+  icon: recursos/icono.png
+nsis:
+  oneClick: false
+  perMachine: false
+  allowElevation: false
+  allowToChangeInstallationDirectory: true
+  installerLanguages: [es_ES]
+  language: '3082'
+  artifactName: Sobre-${version}-Windows.${ext}
+  shortcutName: Sobre
+linux:
+  # El .deb lo crea herramientas/empaquetar-deb.mjs a partir de esta carpeta.
+  target: dir
+  executableName: sobre

@@ -1,0 +1,59 @@
+{
+  "name": "sobre",
+  "productName": "Sobre",
+  "version": "0.4.1",
+  "description": "Cliente de correo minimalista en español",
+  "main": "out/main/index.js",
+  "author": {
+    "name": "AppsBy-S",
+    "email": "363696684+AppsBy-S@users.noreply.github.com"
+  },
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "start": "electron-vite build && electron .",
+    "demo": "electron-vite build && electron . --demo",
+    "tipos": "tsc --noEmit",
+    "test": "vitest run",
+    "test:app": "electron-vite build && node herramientas/comprobar.mjs && node herramientas/comprobar-real.mjs",
+    "capturas": "electron-vite build && node herramientas/capturas.mjs",
+    "instalador:windows": "electron-vite build && electron-builder --win",
+    "instalador:linux": "electron-vite build && electron-builder --linux dir && node herramientas/empaquetar-deb.mjs"
+  },
+  "devDependencies": {
+    "@types/html-to-text": "^9.0.4",
+    "@types/mailparser": "^3.9.0",
+    "@types/node": "^24.19.5",
+    "@types/nodemailer": "^8.0.2",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/sanitize-html": "^2.16.2",
+    "@types/smtp-server": "^3.5.13",
+    "@vitejs/plugin-react": "^6.3.1",
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
+    "electron-vite": "^6.0.0",
+    "hoodiecrow-imap": "^3.3.1",
+    "pdfjs-dist": "^6.5.438",
+    "playwright-core": "^1.66.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "selfsigned": "^5.5.0",
+    "smtp-server": "^3.22.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "html-to-text": "^10.0.1",
+    "imapflow": "^2.15.0",
+    "mailparser": "^3.15.5",
+    "nodemailer": "^10.6.7",
+    "sanitize-html": "^2.19.0",
+    "zod": "^4.6.7"
+  },
+  "homepage": "https://github.com/AppsBy-S",
+  "desktopName": "sobre.desktop"
+}
